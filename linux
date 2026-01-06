@@ -1,0 +1,2 @@
+linux provides a stable souce and scriptable enviorment that suits automation ,its case sensitive and itsopen source some of the linux cmd are pwd ,ls,ls-a,ls-l,cd.cd..,mkdir ,mkdir folder1 ,folder2 ,touch filename,
+echo"hey",vi file1.txt,nano file2.txt,cat file1.txt ,clear,rm file1.txt,rmdir folder1,cp file1.txt,copy file2.txt,mv file.txt,mv file1.txt file2.txt

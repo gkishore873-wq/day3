@@ -1,0 +1,1 @@
+git is a verzion control system which manages changes and merges into the main repo and git hub is a cloud repo in which the work can be divided into parts among team and shared via git hub in cloud repo and merged while testing ,
